@@ -1,6 +1,6 @@
 {
   "name": "happy-mark",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "type": "module",
   "description": "markdown to js ast parser",
   "exports": {
