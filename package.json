@@ -56,7 +56,7 @@
   "homepage": "https://github.com/coderaiser/happy-mark",
   "devDependencies": {
     "@putout/plugin-printer": "^9.0.0",
-    "@putout/test": "^15.4.0",
+    "@putout/test": "^16.1.0",
     "eslint": "^10.0.3",
     "eslint-plugin-node": "^11.0.0",
     "eslint-plugin-putout": "^31.1.1",
