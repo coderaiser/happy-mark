@@ -1,3 +1,12 @@
+2026.12.22, v1.10.0
+
+feature:
+- 36949a4 happy-mark: eslint-plugin-putout v32.1.1
+- bdbe2af happy-mark: @putout/type-checker v1.0.1
+- 67bcf4c happy-mark: @putout/test v16.1.0
+- 5c9baa1 happy-mark: @putout/plugin-printer v9.0.0
+- dbd2490 @putout/type-checker: apply
+
 2026.10.05, v1.9.1
 
 feature:
