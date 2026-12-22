@@ -74,7 +74,7 @@
     "@putout/babel": "^5.7.3",
     "@putout/operator-json": "^3.4.0",
     "@putout/printer": "^18.17.0",
-    "@putout/type-checker": "^1.0.0",
+    "@putout/type-checker": "^1.0.1",
     "redstd": "^1.0.2",
     "remark-frontmatter": "^5.0.0",
     "remark-gfm": "^4.0.1",
