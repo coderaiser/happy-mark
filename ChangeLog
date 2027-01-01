@@ -1,3 +1,9 @@
+2027.01.01, v1.10.1
+
+feature:
+- a2bc4c7 happy-mark: @putout/type-checker v1.1.0
+- af71ab0 happy-mark: @putout/printer v19.0.1
+
 2026.12.22, v1.10.0
 
 feature:
